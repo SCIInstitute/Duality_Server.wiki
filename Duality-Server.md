@@ -6,5 +6,5 @@ A scene consists of multiple objects which are rendered by the front end. Object
 
 ## Command Line Options
 
-* --dataPath=<path> specifies the path where the scene definitions are located (default: ./)
-* --tcpPort=<port number> specifies the port where the server is listening for incoming connections from front ends (default: 10123)
+* --dataPath=\<path> specifies the path where the scene definitions are located (default: ./)
+* --tcpPort=\<port number> specifies the port where the server is listening for incoming connections from front ends (default: 10123)
